@@ -24,13 +24,11 @@ The system aims to improve record keeping, stock monitoring and the management o
 - **Stock Monitoring:** Ensuring sales are made against available stock and identifying stock shortages.
 - **Sales Reporting:** Supporting management reporting and aggregated sales information.
 
-## Technologies Used
+## 🛠️ Technologies & Tools
 
-- HTML5
-- CSS3
-- JavaScript
-- Node.js
-- MongoDB
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb" />
+</p>
 
 ## Project Structure
 
