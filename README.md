@@ -27,7 +27,7 @@ The system aims to improve record keeping, stock monitoring and the management o
 ## Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb,git,github" />
 </p>
 
 ## Project Structure
