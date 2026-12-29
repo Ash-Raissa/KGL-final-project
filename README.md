@@ -24,7 +24,7 @@ The system aims to improve record keeping, stock monitoring and the management o
 - **Stock Monitoring:** Ensuring sales are made against available stock and identifying stock shortages.
 - **Sales Reporting:** Supporting management reporting and aggregated sales information.
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb" />
